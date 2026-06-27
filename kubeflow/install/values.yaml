@@ -1,0 +1,4 @@
+# Kubeflow Helm values
+# Using kubeflow/kubeflow manifests via kustomize
+# Full install requires cert-manager, istio, and dex
+# Documented here for reference — see README for step-by-step
